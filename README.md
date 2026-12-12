@@ -6,7 +6,7 @@ Catatan belajar mandiri course **Post-Quantum Cryptography 101 Crash Course** di
 
 | Bab | Sub-bab | Isi | Status |
 |---|---|---|---|
-| 1. Presentation & Video | [1.1 PQC 101 Crash Course](1-Presentation-and-Video/1.1-PQC-101-Crash-Course/) | Slides, Intro & Agenda, Part 1–3, Knowledge Check | ⏳ 0/5 video |
+| 1. Presentation & Video | [1.1 PQC 101 Crash Course](1-Presentation-and-Video/1.1-PQC-101-Crash-Course/) | Slides, Intro & Agenda, Part 1–3, Knowledge Check | 🟡 deck 30 slide diringkas · ⏳ narasi 0/5 video |
 | 2. Certification | [Certification](2-Certification/) | Exam notes (tanpa kunci jawaban) | ⏳ |
 
 ## Struktur Course
